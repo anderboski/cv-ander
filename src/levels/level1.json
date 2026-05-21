@@ -1,0 +1,35 @@
+{
+  "name": "Ander — Chapter 1",
+  "width": 3200,
+  "height": 540,
+  "spawn": { "x": 80, "y": 440 },
+  "entities": [
+    { "id": "g1", "type": "ground",   "x": 0,    "y": 500, "w": 900,  "h": 40 },
+    { "id": "g2", "type": "ground",   "x": 980,  "y": 500, "w": 600,  "h": 40 },
+    { "id": "g3", "type": "ground",   "x": 1680, "y": 500, "w": 1520, "h": 40 },
+    { "id": "p1", "type": "ground",   "x": 1180, "y": 400, "w": 140,  "h": 20 },
+    { "id": "p2a", "type": "ground",  "x": 1900, "y": 440, "w": 180,  "h": 20 },
+    { "id": "p2b", "type": "ground",  "x": 1900, "y": 380, "w": 120,  "h": 20 },
+    { "id": "p2c", "type": "ground",  "x": 1900, "y": 320, "w": 60,   "h": 20 },
+    { "id": "o1", "type": "obstacle", "x": 720,  "y": 470, "w": 30,   "h": 30 },
+    { "id": "o2", "type": "obstacle", "x": 1620, "y": 470, "w": 30,   "h": 30 },
+    {
+      "id": "c1",
+      "type": "cv-box",
+      "x": 360, "y": 300, "w": 40, "h": 40,
+      "message": "<h2>2018 — First job</h2><p>Joined Acme as a junior engineer. Wrote a lot of CSS and learned what a deploy was.</p>"
+    },
+    {
+      "id": "c2",
+      "type": "cv-box",
+      "x": 1240, "y": 230, "w": 40, "h": 40,
+      "message": "<h2>2021 — Lead role</h2><p>Led the platform team. Shipped the v2 rewrite under budget.</p>"
+    },
+    {
+      "id": "c3",
+      "type": "cv-box",
+      "x": 1910, "y": 240, "w": 40, "h": 40,
+      "message": "<h2>2024 — Founded thing</h2><p>Started a tiny company. Still alive. <a href=\"https://example.com\" target=\"_blank\" rel=\"noopener\">example.com</a></p>"
+    }
+  ]
+}
